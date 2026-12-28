@@ -17,4 +17,4 @@ Token: $WHISKHOOD, launching on Pons (Robinhood Chain). CA coming soon; it will 
 - Read-only REST API under /api/v1 and an MCP server at /mcp: https://whiskhood.xyz/docs#api
 
 ## Links
-Website https://whiskhood.xyz · X https://x.com/whiskwood · Telegram https://t.me/whiskhood
+Website https://whiskhood.xyz · X https://x.com/whiskwood · Telegram https://t.me/whiskhood · GitHub https://github.com/whiskhood/whiskhood

@@ -40,7 +40,7 @@ window.WHISKHOOD = {
   links: {
     x: 'https://x.com/whiskwood',          // https://x.com/<handle> — set by launch.py x=
     telegram: 'https://t.me/whiskhood',   // https://t.me/<channel> — set by launch.py tg=
-    github: '',   // public source code (repo whiskhood)
+    github: 'https://github.com/whiskhood/whiskhood',   // public source code (repo whiskhood)
     pons: '',       // empty = automatic: https://ponsfamily.com/launchpad/<CA>
   },
 

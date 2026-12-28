@@ -1,6 +1,6 @@
 /* WHISKHOOD: the night desk behind every page with body[data-sky] (loaded by core.js after first paint). ES module, no dependencies.
 
-   import { startSky } from './home-night.js?v=7bf049a42c';
+   import { startSky } from './home-night.js?v=569a427912';
    const sky = startSky({ mode: 'full' | 'calm', quality: 'high' | 'low' });
    sky.burst(x, y, n)      // a puff of sparks at a viewport point (gold buttons, the CA copy)
    sky.setDim(k)           // 0..1: 1 = something covers the whole screen, drawing stops

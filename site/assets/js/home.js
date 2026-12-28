@@ -10,7 +10,7 @@
 import { initIntro, mountCat } from './home-intro.js?v=706bcf498e';
 import { initRail } from './home-emblem.js?v=877df5b2df';
 import { initMascots } from './home-mascot.js?v=b2ec93d5d5';
-import { startField } from './home-field.js?v=581a9f30ea';
+import { startField } from './home-field.js?v=7c486dfdaf';
 import { initGlobe } from './home-globe.js?v=38ef077659';
 import { initCoach } from './home-coach.js?v=e99407de7b';
 import { markets, candles as getCandles, lighterCandle, px, pct, CRYPTO, MARKETS } from './home-lighter.js?v=064e5c9004';
