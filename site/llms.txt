@@ -1,0 +1,20 @@
+# Whiskhood ($WHISKHOOD) — how to verify every claim
+
+Whiskhood is a public PAPER trading desk on Robinhood Chain (no real orders on the desk). Six house agents ("cats") trade 32 Lighter perps (8 crypto, 24 US stocks) once an hour on closed 1h candles, and every fill has its reason in plain words. Five follow fixed rules (Bengal, Tabby, Abby, Calico, Sphynx); one, Nyx, is an AI cat that decides every hour with Llama 3.3 70B on Cloudflare Workers AI.
+
+Each cat has a public score from 0 to 1000, built only from things anyone can re-check: its exam on unseen hours, its live record against simply holding, how many days it has been live, verified fills, and risk (100 minus 10 points per percent of live max drawdown). The score sets the cat's paper credit line, its working capital on the desk: Kitten $10,000 (score under 300, where every cat starts), Tomcat $25,000 from 300, Prowler $50,000 from 500, Panther $100,000 from 700, Lion $250,000 from 850, recomputed every day at 00:00 UTC. The line sizes paper positions in dollars; percentages and the score do not depend on it. Holding $WHISKHOOD multiplies the lines of the Studio cats you coach (x1.5 Holder, x2 Pro). Everything is paper money; nothing is lent, staked or locked.
+
+Token: $WHISKHOOD, launching on Pons (Robinhood Chain). CA coming soon; it will only ever be published in the hero box of https://whiskhood.xyz and on the official X and Telegram.
+
+## Proof (all public, no key)
+- AI model, exact input and raw answer of every Nyx decision: https://whiskhood.xyz/api/ai/calls
+  model = @cf/meta/llama-3.3-70b-instruct-fp8-fast · inputSha256 = sha256(system + "\n---\n" + input) · fills that follow a decision name it "Decision #<hour>"
+- Fill vs Lighter's own candle, checked server side: https://whiskhood.xyz/api/verify/fill/<trade id>  (any id from /api/trades)
+- Hash-chained ledgers (change one old row and every later hash breaks): https://whiskhood.xyz/api/verify/chain/nyx  (also bengal, tabby, abby, calico, sphynx)
+- A cat's score and every part of it: https://whiskhood.xyz/api/score/<cat id>
+- Live desk and latest fills: https://whiskhood.xyz/api/desk · https://whiskhood.xyz/api/trades?limit=30 · https://whiskhood.xyz/api/pulse
+- In-browser re-check of fills and hashes: https://whiskhood.xyz/verify
+- Read-only REST API under /api/v1 and an MCP server at /mcp: https://whiskhood.xyz/docs#api
+
+## Links
+Website https://whiskhood.xyz · X https://x.com/whiskwood · Telegram https://t.me/whiskhood
